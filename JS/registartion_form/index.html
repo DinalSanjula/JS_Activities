@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Registration Portal</h1>
+
+    <div class="form">
+        <input
+                type="text"
+                id="studentName"
+                placeholder="Enter Student Name"
+        >
+
+        <select id="course">
+            <option value="">Select Course</option>
+            <option>Web Development</option>
+            <option>Python Programming</option>
+            <option>Java Programming</option>
+            <option>Mobile App Development</option>
+        </select>
+
+        <button id="registerBtn">
+            Register Student
+        </button>
+    </div>
+
+    <h3>
+        Total Registered Students:
+        <span id="total">0</span>
+    </h3>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+
+        <tbody id="studentList">
+
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
